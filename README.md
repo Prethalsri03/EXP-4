@@ -2,7 +2,7 @@
 
 | **Name: Prethal sri S| | **Reg. No.: 26000045| |
 |---|---|---|---|
-| **Date:  | | **Batch / Section: 26ODJ153| |
+| **Date: 3.12.2026** | | **Batch / Section: 26ODJ153| |
 
 ---
 
